@@ -1,0 +1,41 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+
+# Experimental data
+code/data/*
+!code/data/README.md
+
+# Experimental results
+code/results/*
+!code/results/README.md
+
+# Raw telemetry and logs
+*.trace
+*.log
+*.pcap
+trace.dat
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Jekyll-generated files
+docs/_site/
+docs/.jekyll-cache/
+docs/.jekyll-metadata
